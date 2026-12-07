@@ -1,4 +1,8 @@
-# Rainfall Trends Visualization, Anomaly Detection & Forecasting
+# Rainfall Prediction — Time-Series Forecasting & Statistical Modeling
+
+## Reproducible forecasting evaluation
+
+The evaluation benchmarks 22 configurations using chronological splits and expanding-window backtesting on 115 annual observations (1901–2015). The original ARIMA reference achieved 95.83 mm test RMSE, 24.22% below the previous-year baseline over 20 held-out years. The historical mean won validation; ARIMA showed no clear statistical advantage over it. See [evaluation instructions](EVALUATION.md), [full report](evaluation_results/REPORT.md), and [test metrics](evaluation_results/test_metrics.csv). The original exploratory examples below are retained for context, not as validated long-range forecasts.
 
 ## 📌 Overview
 This project aims to visualize and detect anomalies in historical rainfall data and forecast future rainfall trends using machine learning techniques such as **Isolation Forest**, **K-Means Clustering**, and **ARIMA Time Series Forecasting**.
@@ -27,8 +31,8 @@ The dataset contains annual and seasonal rainfall data for different years, with
 ## 🚀 Installation
 1. Clone this repository:
    ```sh
-   git clone https://github.com/yourusername/rainfall_trends.git
-   cd rainfall_trends
+   git clone https://github.com/Kirtibhanu07/Rainfall_trends.git
+   cd Rainfall_trends
    ```
 2. Install dependencies:
    ```sh
